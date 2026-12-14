@@ -1,0 +1,6 @@
+﻿services:
+  - type: web
+    name: brightwave-studio
+    runtime: static
+    branch: main
+    staticPublishPath: .
